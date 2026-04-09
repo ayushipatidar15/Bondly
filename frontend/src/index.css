@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* GLOBAL BACKGROUND */
+
+body{
+  min-height: 100vh;
+  background: linear-gradient(180deg,#f3ecff 0%,#e6d8ff 40%,#dcc7ff 100%);
+  font-family: "Inter", sans-serif;
+}
+
+
+/* PROFILE CARD */
+
+.bg-white{
+  border-radius: 24px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+}
+
+
+/* PAGE BACKGROUND */
+
+.bg-gray-100{
+  background: linear-gradient(180deg,#f3ecff 0%,#e6d8ff 40%,#dcc7ff 100%);
+}
+
+
+/* PROFILE IMAGE */
+
+.image img{
+  border: 5px solid white;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+
+/* FOLLOW BUTTON */
+
+.bg-blue-400{
+  background: linear-gradient(135deg,#7c5cff,#9333ea);
+}
+
+.bg-blue-500{
+  background: linear-gradient(135deg,#7c5cff,#9333ea);
+}
+
+
+/* UNFOLLOW BUTTON */
+
+.bg-red-500{
+  background:#ff6b6b;
+}
+
+
+/* REEL BUTTON */
+
+.bg-gray-500{
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+
+/* CONTROLS (POSTS / REELS) */
+
+.controls{
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+
+/* HOVER EFFECTS */
+
+button{
+  transition: all .25s ease;
+}
+
+button:hover{
+  transform: translateY(-2px);
+}
+
+
+/* INPUT STYLE */
+
+.custom-input{
+  background:#f3f4f6;
+  border-radius:12px;
+  padding:8px 20px;
+  border:1px solid transparent;
+}
+
+.custom-input:focus{
+  border-color:#7c5cff;
+  outline:none;
+}
+
+
+/* AUTH BUTTON */
+
+.auth-btn{
+  border-radius:12px;
+  background: linear-gradient(135deg,#7c5cff,#9333ea);
+  color:white;
+  font-weight:500;
+}
+
+.auth-btn:hover{
+  background: linear-gradient(135deg,#6b4df3,#7e22ce);
+}
